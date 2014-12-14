@@ -52,3 +52,5 @@ Generate events to show the progress for each active order, through a sequence o
 
 Extend the progress page to show real-time progress updates for each active order.
 
+_(Hint: Observe that this part has similarities to the "To Do" app in the pre-work.)_
+
