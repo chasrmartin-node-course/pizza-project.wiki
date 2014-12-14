@@ -11,7 +11,9 @@ This is a page for the Pizza.IO project.  Here are the steps for today's project
    - Create a trial account (free for 10 days)
    - If you already did a trial, email me and I’ll set something up 
 1. Review these tutorials:
-   - [Setting up a MEAN stack single page application](http://scotch.io/bar-talk/setting-up-a-mean-stack-single-page-application) (_Note: This is the starter kit tutorial, but use with caution as the tutorial is out of sync with the actual code.  In case of confusion, follow Obi-Wan's advice, and "Use the Source"._);
+   - [Setting up a MEAN stack single page application](http://scotch.io/bar-talk/setting-up-a-mean-stack-single-page-application) 
+
+> (_Note: This is the starter kit tutorial, but use with caution as the tutorial is out of sync with the actual code.  In case of confusion, follow Obi-Wan's advice, and "Use the Source"._);
    - [Create a single-page to-do app with Node and Angular](http://scotch.io/tutorials/javascript/creating-a-single-page-todo-app-with-node-and-angular).
 
 ### Project
