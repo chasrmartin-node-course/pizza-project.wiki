@@ -1,0 +1,39 @@
+This is a page for the Pizza.IO project.  Here are the steps for today's project:
+
+### Prework
+
+1. Set-up your development environment 
+   - install node.js (instructions here)[];
+   - install bower (instructions here)[];
+   - download and unzip the MEAN Application Starter Kit (found here)[http://scotch.io/bar-talk/setting-up-a-mean-stack-single-page-application].
+   - Either install MongoDB on your local machine (download (here)[https://www.mongodb.org/downloads] or set up a MongoLab free account (here)[https://mongolab.com/].
+1. Read Node in Action (Chapters 1 - 3) via Safari Books Online
+   1. Create a trial account (free for 10 days)
+   2. If you already did a trial, email me and I’ll set something up 
+1. Review these tutorials:
+   - (Setting up a MEAN stack single page application)[http://scotch.io/bar-talk/setting-up-a-mean-stack-single-page-application] (Note: This is the starter kit tutorial, but use with caution as the tutorial is out of sync with the actual code.  In case of confusion, follow Obi-Wan's advice, and "Use the Source".)
+   - (Create a single-page to-do app with Node and Angular)[http://scotch.io/tutorials/javascript/creating-a-single-page-todo-app-with-node-and-angular]
+
+### Project
+
+Build a simple Pizza delivery service site.  
+
+#### Step 0.
+
+Follow the instructions in the downloaded README to install the starter kit and run it locally.  Make sure it runs and shows the various starter kit pages, which should look like:
+
+(I'll put them in when I figure out how to host the images)
+
+#### Step 1.
+
+Revise the starter kit pages to fit a pizza-delivery service.  Set up simple static pages for a home page, a menu, an order page, and a progress page for the order, with an appropriate controller, service, and route for each one.
+
+#### Step 2.
+
+Set up a simple order page to let you order a pizza.  Go as wild as you like but remember this is a one-day project: a form with a short checklist is sufficient.
+
+#### Step 3.
+
+Integrate with MongoDB so each order is stored in a Mongo document.  Give the order an ID so you can list orders in progress.  
+
+
