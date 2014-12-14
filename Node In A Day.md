@@ -8,8 +8,8 @@ This is a page for the Pizza.IO project.  Here are the steps for today's project
    - download and unzip the MEAN Application Starter Kit [found here](http://scotch.io/bar-talk/setting-up-a-mean-stack-single-page-application).
    - Either install MongoDB on your local machine (download [here](https://www.mongodb.org/downloads) or set up a MongoLab free account [here](https://mongolab.com/).
 1. Read Node in Action (Chapters 1 - 3) via Safari Books Online
-   1. Create a trial account (free for 10 days)
-   2. If you already did a trial, email me and I’ll set something up 
+   - Create a trial account (free for 10 days)
+   - If you already did a trial, email me and I’ll set something up 
 1. Review these tutorials:
    - [Setting up a MEAN stack single page application](http://scotch.io/bar-talk/setting-up-a-mean-stack-single-page-application) (_Note: This is the starter kit tutorial, but use with caution as the tutorial is out of sync with the actual code.  In case of confusion, follow Obi-Wan's advice, and "Use the Source"._)
    - [Create a single-page to-do app with Node and Angular];(http://scotch.io/tutorials/javascript/creating-a-single-page-todo-app-with-node-and-angular).
@@ -34,6 +34,21 @@ Set up a simple order page to let you order a pizza.  Go as wild as you like but
 
 #### Step 3.
 
-Integrate with MongoDB so each order is stored in a Mongo document.  Give the order an ID so you can list orders in progress.  
+Integrate with MongoDB so each order is stored in a Mongo document.  Give the order an ID so you can list orders in progress.  (If you need a quick review on Mongoose, you can find one [here](http://mongoosejs.com/docs/).)
 
+#### Step 4.
+
+Extend the progress page to show each order that is active.
+
+#### Step 5.
+
+Generate events to show the progress for each active order, through a sequence of states like 'ordered', 'prep', 'cooking', 'out for delivery', and update the order to show it's current state and keep a history of the time for each previous state.  So, for exanple, you might have
+
+* ordered: 10:08
+* prep: started at 10:10
+* cooking: started at 10:15
+* out for delivery: 10:27
+* delivered: 10:37.
+
+Extend the progress page to show real-time progress updates for each active order.
 
