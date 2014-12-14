@@ -59,4 +59,4 @@ _(Hint: Observe that this part has similarities to the "To Do" app in the pre-wo
 
 #### Step 6 (Stretch)
 
-Extend this with a map as in the final slide.
+Extend this with a map as in [this](https://github.com/chasrmartin-node-course/pizza-project/wiki/Cameron-Hendrix's-Pizza-Map-(as-revised)).
