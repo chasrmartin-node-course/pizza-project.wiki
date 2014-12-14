@@ -6,13 +6,13 @@ This is a page for the Pizza.IO project.  Here are the steps for today's project
    - install node.js (instructions here)[];
    - install bower (instructions here)[];
    - download and unzip the MEAN Application Starter Kit [found here](http://scotch.io/bar-talk/setting-up-a-mean-stack-single-page-application).
-   - Either install MongoDB on your local machine (download (here)[https://www.mongodb.org/downloads] or set up a MongoLab free account (here)[https://mongolab.com/].
+   - Either install MongoDB on your local machine (download [here](https://www.mongodb.org/downloads) or set up a MongoLab free account [here](https://mongolab.com/).
 1. Read Node in Action (Chapters 1 - 3) via Safari Books Online
    1. Create a trial account (free for 10 days)
    2. If you already did a trial, email me and I’ll set something up 
 1. Review these tutorials:
-   - (Setting up a MEAN stack single page application)[http://scotch.io/bar-talk/setting-up-a-mean-stack-single-page-application] (Note: This is the starter kit tutorial, but use with caution as the tutorial is out of sync with the actual code.  In case of confusion, follow Obi-Wan's advice, and "Use the Source".)
-   - (Create a single-page to-do app with Node and Angular)[http://scotch.io/tutorials/javascript/creating-a-single-page-todo-app-with-node-and-angular]
+   - [Setting up a MEAN stack single page application](http://scotch.io/bar-talk/setting-up-a-mean-stack-single-page-application) (_Note: This is the starter kit tutorial, but use with caution as the tutorial is out of sync with the actual code.  In case of confusion, follow Obi-Wan's advice, and "Use the Source"._)
+   - [Create a single-page to-do app with Node and Angular];(http://scotch.io/tutorials/javascript/creating-a-single-page-todo-app-with-node-and-angular).
 
 ### Project
 
