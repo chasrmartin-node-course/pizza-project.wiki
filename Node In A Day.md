@@ -63,5 +63,5 @@ Extend this with a map as in [this](https://github.com/chasrmartin-node-course/p
 
 ### Further Reading
 
-# http://scotch.io/tutorials/javascript/node-and-angular-to-do-app-application-organization-and-structure
+* http://scotch.io/tutorials/javascript/node-and-angular-to-do-app-application-organization-and-structure
 * http://scotch.io/tutorials/javascript/node-and-angular-to-do-app-controllers-and-services
