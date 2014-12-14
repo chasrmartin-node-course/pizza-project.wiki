@@ -60,3 +60,8 @@ _(Hint: Observe that this part has similarities to the "To Do" app in the pre-wo
 #### Step 6 (Stretch)
 
 Extend this with a map as in [this](https://github.com/chasrmartin-node-course/pizza-project/wiki/Cameron-Hendrix's-Pizza-Map-(as-revised)).
+
+### Further Reading
+
+# http://scotch.io/tutorials/javascript/node-and-angular-to-do-app-application-organization-and-structure
+* http://scotch.io/tutorials/javascript/node-and-angular-to-do-app-controllers-and-services
