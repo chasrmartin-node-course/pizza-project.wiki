@@ -5,7 +5,7 @@ This is a page for the Pizza.IO project.  Here are the steps for today's project
 1. Set-up your development environment 
    - install node.js (instructions here)[];
    - install bower (instructions here)[];
-   - download and unzip the MEAN Application Starter Kit (found here)[http://scotch.io/bar-talk/setting-up-a-mean-stack-single-page-application].
+   - download and unzip the MEAN Application Starter Kit [found here](http://scotch.io/bar-talk/setting-up-a-mean-stack-single-page-application).
    - Either install MongoDB on your local machine (download (here)[https://www.mongodb.org/downloads] or set up a MongoLab free account (here)[https://mongolab.com/].
 1. Read Node in Action (Chapters 1 - 3) via Safari Books Online
    1. Create a trial account (free for 10 days)
