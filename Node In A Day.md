@@ -54,3 +54,7 @@ Extend the progress page to show real-time progress updates for each active orde
 
 _(Hint: Observe that this part has similarities to the "To Do" app in the pre-work.)_
 
+
+#### Step 6 (Stretch)
+
+Extend this with a map as in the final slide.
