@@ -8,7 +8,7 @@ To focus on the 'node' aspects of the project, generate the number of pizzas and
 
 ## Quick Start
 
-I've stolen a template from Cameron Hendrix (from [here](https://gist.github.com/cmrnh/f97158157e6da206b8db)) a template for the front-end. Call `drawPizza()` to draw a pizza on the grid, and call `drawBoard()` to reset the grid.
+I've stolen a template from Cameron Hendrix (from [here](https://gist.github.com/cmrnh/f97158157e6da206b8db) and [here](http://jsfiddle.net/epor44zt/)). Call `drawPizza()` to draw a pizza on the grid, and call `drawBoard()` to reset the grid.
 
 ## Stretch Goal
 
