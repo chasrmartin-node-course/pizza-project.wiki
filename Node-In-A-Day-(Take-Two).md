@@ -247,4 +247,9 @@ public/
 
 * Modify the `database.js` file to point to your own Mongo DB.
 
-Run.
+Run with `node server.js`, open <http://localhost:8080> and add a couple of to-do's.
+
+#### Step 6: Experiment with the API.
+
+Now we're going to look at the app from the command line, and ignore the front end we just install.ed
+
