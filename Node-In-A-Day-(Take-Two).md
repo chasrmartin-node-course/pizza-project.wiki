@@ -290,3 +290,55 @@ This is because the Angular application will load our to-do's dynamically.  The 
 ```
 $ http http://localhost:8080/api/todos`
 ```
+
+You might get an example list this:
+```
+HTTP/1.1 200 OK
+Connection: keep-alive
+Content-Length: 118
+Content-Type: application/json; charset=utf-8
+Date: Sun, 18 Jan 2015 18:40:46 GMT
+ETag: W/"76-127759608"
+X-Powered-By: Express
+
+[
+    {
+        "__v": 0,
+        "_id": "54bbf95cd4268c8d0469e735",
+        "text": "first"
+    },
+    {
+        "__v": 0,
+        "_id": "54bbfcded4268c8d0469e736",
+        "text": "second"
+    }
+]
+```
+
+Now, open your Mongo command line client.  The database is `test`, the collection is `todos`, so (this example is from my setup, should be made generic):
+```
+MongoDB shell version: 2.6.6
+connecting to: test
+loaded ~/.mongorc.js
+18:01:46Z chasrmartin > use test
+switched to db test
+18:01:01Z chasrmartin > show collections
+creds
+kittens
+system.indexes
+todos
+18:01:06Z chasrmartin > db.todoes.find()
+18:01:31Z chasrmartin > db.todos.find()
+{
+	"_id" : ObjectId("54bbf95cd4268c8d0469e735"),
+	"text" : "first",
+	"__v" : 0
+}
+{
+	"_id" : ObjectId("54bbfcded4268c8d0469e736"),
+	"text" : "second",
+	"__v" : 0
+}
+```
+
+This right here demonstrates the major advantage of using the MEAN stack and MongoDB.  The database and the representation you use in the front end are clearly and closely related.
