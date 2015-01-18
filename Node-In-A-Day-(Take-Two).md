@@ -19,11 +19,11 @@ We assume the student is already reasonably familiar, in particular, with HTML, 
 # Prework
 
 1. Set-up your development environment 
-   - install node.js (instructions here)[https://github.com/joyent/node/wiki/installation];
-   - Either install MongoDB on your local machine (download [here](https://www.mongodb.org/downloads))or set up a MongoLab free account (which you can do [here](https://mongolab.com/).)
+   - install node.js [instructions here](https://github.com/joyent/node/wiki/installation);
+   - Either install MongoDB on your local machine (download [here](https://www.mongodb.org/downloads))or set up a MongoLab free account (which you can do [here](https://mongolab.com/).)  Make sure you can [[run the mongo command line client on your mongo instance]]. 
      - [[setting up a local Mongo]]
      - [[setting up a MongoLab instance]]
-     -- *other free mongos?*
+     - *other free mongos?*
    - install (httpie)[https://pypi.python.org/pypi/httpie]
 
 2. Review these tutorials
@@ -285,4 +285,8 @@ Now, where are the to-do items you entered?  The HTML includes just this:
 				</p>
 ```
 
-This is because the Angular application will load our to-do's dynamically.  The 
+This is because the Angular application will load our to-do's dynamically.  The data comes from our API, and all the to-do items are at `/api/todos`.  Let's look:
+
+```
+$ http http://localhost:8080/api/todos`
+```
