@@ -74,8 +74,8 @@ Look at the file `package.json`:
 ```
 
 The dependencies section shows which packages are to be installed. These are:
-* (express.js)[http://expressjs.com/] -- an application framework that will provide tools for building our APIs under HTTP
-* (mongoose.js)[http://mongoosejs.com/] -- a "object-document mapper" layer for MongoDB in Node.
+* [express.js](http://expressjs.com/) -- an application framework that will provide tools for building our APIs under HTTP
+* [mongoose.js](http://mongoosejs.com/) -- a "object-document mapper" layer for MongoDB in Node.
 
 This includes three packages we aren't interested in for the day. 
 
