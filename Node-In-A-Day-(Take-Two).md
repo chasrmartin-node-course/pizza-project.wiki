@@ -21,13 +21,21 @@ We assume the student is already reasonably familiar, in particular, with HTML, 
 1. Set-up your development environment 
    - install node.js (instructions here)[https://github.com/joyent/node/wiki/installation];
    - Either install MongoDB on your local machine (download [here](https://www.mongodb.org/downloads))or set up a MongoLab free account (which you can do [here](https://mongolab.com/).)
+     - [[setting up a local Mongo]]
+     - [[setting up a MongoLab instance]]
+     -- *other free mongos?*
    - install (httpie)[https://pypi.python.org/pypi/httpie]
 
 2. Review these tutorials
    - [Setting up a MEAN stack single page application](http://scotch.io/bar-talk/setting-up-a-mean-stack-single-page-application) 
    - [Create a single-page to-do app with Node and Angular](http://scotch.io/tutorials/javascript/creating-a-single-page-todo-app-with-node-and-angular).
 
-3. Download and unpack (or clone using `git clone`) the To-Do tutorial code.  We will be stealing liberally from this.
+3. Download and unpack (or clone using `git clone`) the To-Do tutorial code.  We will be stealing liberally from this.  If you clone it, you will get the results in a directory names `node-todo`. We'll assume that this is the name of the toturial code, and we'll assume your code is in a peer directory named `project`.
+
+```
+$ ls -FaCd
+node-todo/ project/
+``` 
 
 ### Project
 
@@ -277,3 +285,4 @@ Now, where are the to-do items you entered?  The HTML includes just this:
 				</p>
 ```
 
+This is because the Angular application will load our to-do's dynamically.  The 
