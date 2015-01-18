@@ -1,1 +1,33 @@
-Blank
+This is notes from debriefing the 18 Jan retry.
+
+We used the [[Take two]] page.
+
+Morgan started at about 11:30 (all times Eastern) with the prework.
+
+We started at about 13:10 
+
+* Scope (Morgan)
+
+  * this seems good for a 6 hour workshop 
+  * our actual time was 2h40 but much of the initial setup had been done from the first iteration
+  * Liked using the pre-written todo because it saves biolerplate
+  * scotch.io tutorial isn't in sync with code
+
+* Scope (charlie)
+
+  * I think maybe it needs more angular, this has concentrated on the back end
+  * it seems possible it's a little short
+  * for the formal course we should write our own example. scotch.io isn't in sync (see above) plus they're a little too cute sometimes.
+
+* we have [[Notes taken]] on immediate problems.
+
+* Mongo prework was helpful
+  * use trymongo [link]
+  * mongo tutorials
+  * Mongoose quickstart
+
+* More information on setting up the mongolab and on using mongo from command lein
+
+* Ultimately the question is whether this is worth pursuing further.  I'll let Morgan make his own notes, but what we're looking for is getting up the first flat part of the learning curve. It appears that this can be done with a one-day course.
+
+* I (Charlie) think doing this with a group might be a valuable way to try it.  I'd like to try this with a chat group and 4-6 students working together.
