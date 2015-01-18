@@ -251,5 +251,29 @@ Run with `node server.js`, open <http://localhost:8080> and add a couple of to-d
 
 #### Step 6: Experiment with the API.
 
-Now we're going to look at the app from the command line, and ignore the front end we just install.ed
+Now we're going to look at the app from the command line, and ignore the front end we just installed.
+
+* Read the instructions for [HttPIE](https://pypi.python.org/pypi/httpie)
+
+* Get the basic page:
+
+```
+$ http http://localhost:8080
+```
+
+By default, HttPIE does a GET of the address you give it, and sure enough, you should get the HTML (plus some headers) from the page we have.
+
+Now, where are the to-do items you entered?  The HTML includes just this:
+```html
+<!-- LOOP OVER THE TODOS IN $scope.todos -->
+				<div class="checkbox" ng-repeat="todo in todos">
+					<label>
+						<input type="checkbox" ng-click="deleteTodo(todo._id)"> {{ todo.text }}
+					</label>
+				</div>
+
+				<p class="text-center" ng-show="loading">
+					<span class="fa fa-spinner fa-spin fa-3x"></span>
+				</p>
+```
 
