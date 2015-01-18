@@ -16,6 +16,8 @@ We assume the student is already reasonably familiar, in particular, with HTML, 
 * Understanding the basic concepts of "RESTful" APIs to web applications
 * Constructing a RESTful application
 
+[[Notes taken]]
+
 # Prework
 
 1. Set-up your development environment 
