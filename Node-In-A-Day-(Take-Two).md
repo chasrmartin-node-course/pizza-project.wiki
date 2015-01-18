@@ -35,7 +35,9 @@ We're going to follow the To Do tutorial.
 
 #### Step 0.
 
-Download and install the Scotch.io To Do list tutorial.  The instructions on the web page a slightly wrong, so use these steps below:
+Download and install the Scotch.io To Do list tutorial.  We'll be referring to this (and stealing code) as we go.
+
+The instructions on the web page a slightly wrong, so use these steps below:
 
 ```
 $ git clone https://github.com/scotch-io/node-todo.git
@@ -72,3 +74,126 @@ This includes three packages we aren't interested in for the day.
 * morgan.js -- a logging package
 * body-parser -- tools for manipulating the DOM components from the browser side inside the Node server
 * method-override -- a tool that lets you interpose your own code into a request handler. 
+
+#### Step 1: Create the "Base Setup" in a new directory.
+
+```
+$ mkdir -p project/public
+```
+
+You can pick your own name for "project".  This creates the `project` directory and one subdirectory `public`.
+
+Copy in the package.json file above, and run `npm install`.
+
+Copy in the base `server.js`:
+```
+// server.js
+
+    // set up ========================
+    var express  = require('express');
+    var app      = express();                               // create our app w/ express
+    var mongoose = require('mongoose');                     // mongoose for mongodb
+    var morgan = require('morgan');             // log requests to the console (express4)
+    var bodyParser = require('body-parser');    // pull information from HTML POST (express4)
+    var methodOverride = require('method-override'); // simulate DELETE and PUT (express4)
+
+    // configuration =================
+
+    mongoose.connect('mongodb://node:node@mongo.onmodulus.net:27017/uwO3mypu');     // connect to mongoDB database on modulus.io
+
+    app.use(express.static(__dirname + '/public'));                 // set the static files location /public/img will be /img for users
+    app.use(morgan('dev'));                                         // log every request to the console
+    app.use(bodyParser.urlencoded({'extended':'true'}));            // parse application/x-www-form-urlencoded
+    app.use(bodyParser.json());                                     // parse application/json
+    app.use(bodyParser.json({ type: 'application/vnd.api+json' })); // parse application/vnd.api+json as json
+    app.use(methodOverride());
+
+    // listen (start app with node server.js) ======================================
+    app.listen(8080);
+    console.log("App listening on port 8080");
+
+```
+
+Modify the `mongoose.connect()` line to point to your Mongo instance.
+
+#### Step Two: Create a model
+
+Again, following the tutorial, add:
+
+```
+// define model =================
+    var Todo = mongoose.model('Todo', {
+        text : String
+    });
+```
+
+Yeah, that's it.  No DDL.  Our database consists of a bunch of JSON records:
+
+```
+{ _id: ObjectID(horrible hex number here), text:"Do this!" }
+```
+
+and the `_id` part -- which is the "primary key" is generated automagically by Mongo.
+
+#### Step 3: Create Routes
+
+Again, following the tutorial:
+
+```
+// routes ======================================================================
+
+    // api ---------------------------------------------------------------------
+    // get all todos
+    app.get('/api/todos', function(req, res) {
+
+        // use mongoose to get all todos in the database
+        Todo.find(function(err, todos) {
+
+            // if there is an error retrieving, send the error. nothing after res.send(err) will execute
+            if (err)
+                res.send(err)
+
+            res.json(todos); // return all todos in JSON format
+        });
+    });
+
+    // create todo and send back all todos after creation
+    app.post('/api/todos', function(req, res) {
+
+        // create a todo, information comes from AJAX request from Angular
+        Todo.create({
+            text : req.body.text,
+            done : false
+        }, function(err, todo) {
+            if (err)
+                res.send(err);
+
+            // get and return all the todos after you create another
+            Todo.find(function(err, todos) {
+                if (err)
+                    res.send(err)
+                res.json(todos);
+            });
+        });
+
+    });
+
+    // delete a todo
+    app.delete('/api/todos/:todo_id', function(req, res) {
+        Todo.remove({
+            _id : req.params.todo_id
+        }, function(err, todo) {
+            if (err)
+                res.send(err);
+
+            // get and return all the todos after you create another
+            Todo.find(function(err, todos) {
+                if (err)
+                    res.send(err)
+                res.json(todos);
+            });
+        });
+    });
+
+```
+
