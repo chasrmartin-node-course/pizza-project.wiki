@@ -83,9 +83,9 @@ $ mkdir -p project/public
 
 You can pick your own name for "project".  This creates the `project` directory and one subdirectory `public`.
 
-Copy in the package.json file above, and run `npm install`.
+Copy in the `package.json` file above, and run `npm install`.
 
-Copy in the base `server.js`:
+Copy the code below into the base `server.js`:
 ```
 // server.js
 
