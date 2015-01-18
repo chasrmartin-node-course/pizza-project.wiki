@@ -20,14 +20,14 @@ We assume the student is already reasonably familiar, in particular, with HTML, 
 
 1. Set-up your development environment 
    - install node.js (instructions here)[https://github.com/joyent/node/wiki/installation];
-   - install bower (instructions here)[http://bower.io/#install-bower];
-   - download and unzip the MEAN Application Starter Kit [found here](http://scotch.io/bar-talk/setting-up-a-mean-stack-single-page-application).
    - Either install MongoDB on your local machine (download [here](https://www.mongodb.org/downloads))or set up a MongoLab free account (which you can do [here](https://mongolab.com/).)
    - install (httpie)[https://pypi.python.org/pypi/httpie]
 
 2. Review these tutorials
    - [Setting up a MEAN stack single page application](http://scotch.io/bar-talk/setting-up-a-mean-stack-single-page-application) 
    - [Create a single-page to-do app with Node and Angular](http://scotch.io/tutorials/javascript/creating-a-single-page-todo-app-with-node-and-angular).
+
+3. Download and unpack (or clone using `git clone`) the To-Do tutorial code.  We will be stealing liberally from this.
 
 ### Project
 
@@ -201,7 +201,7 @@ Again, following the tutorial:
 
 #### Step 4: Run the app and stop and think
 
-You can now run the primitive ap[plication with `node server.js`.  
+You can now run the primitive application with `node server.js` or `npm start`.  
 
 What have we done?
 
@@ -216,4 +216,35 @@ Representational State Transfer (REST) is the natural architectural style for We
 * we name those resources using HTTP URL paths
 * we manipulate them using the HTTP verbs: GET for "read", POST for "create", PUT for "update", and DELETE for, you guessed it, "delete".
 
-Our API now has a route to '/api/todos/' and defies two operations: "read all existing todos" and "create a new todo and return the whole list of todos again."
+Our API now has a route to '/api/todos/' and defines two operations: "read all existing todos" and "create a new todo and return the whole list of todos again."
+
+So now that you have the app running, let's add a simple front end.
+
+#### Step 5: Steal the front end.
+
+We're going to now steal the scotch.io app from the download. We will assume the code is in a directory at `../node-todo`.
+
+* copy the `config`, `public`, and `app` directories and the `server.js` file from the tutorial code.
+
+This gives us:
+
+```
+config
+└── database.js
+app
+├── models
+│   └── todo.js
+└── routes.js
+public/
+├── index.html
+└── js
+    ├── controllers
+    │   └── main.js
+    ├── core.js
+    └── services
+        └── todos.js
+```
+
+* Modify the `database.js` file to point to your own Mongo DB.
+
+Run.
