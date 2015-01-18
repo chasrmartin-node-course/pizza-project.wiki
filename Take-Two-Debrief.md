@@ -1,6 +1,6 @@
 This is notes from debriefing the 18 Jan retry.
 
-We used the [[Take two]] page.
+We used the [[Node in a Day (Take Two)]] page.
 
 Morgan started at about 11:30 (all times Eastern) with the prework.
 
