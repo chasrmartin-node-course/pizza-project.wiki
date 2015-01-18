@@ -26,7 +26,7 @@ We assume the student is already reasonably familiar, in particular, with HTML, 
      - [[setting up a local Mongo]]
      - [[setting up a MongoLab instance]]
      - *other free mongos?*
-   - install (httpie)[https://pypi.python.org/pypi/httpie]
+   - install [httpie](https://pypi.python.org/pypi/httpie)
 
 2. Review these tutorials
    - [Setting up a MEAN stack single page application](http://scotch.io/bar-talk/setting-up-a-mean-stack-single-page-application) 
