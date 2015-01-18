@@ -342,3 +342,7 @@ todos
 ```
 
 This right here demonstrates the major advantage of using the MEAN stack and MongoDB.  The database and the representation you use in the front end are clearly and closely related.
+
+#### Step Seven: Add Dates
+
+At this point, we have a real application running.  Now for the fun part:  Add a "date due" field to the application in the Angular component.  Instead of worrying about migrating the database, use `db.todos.drop()` from the Mongo client to drop the collection.
