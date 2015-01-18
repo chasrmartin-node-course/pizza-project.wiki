@@ -18,3 +18,8 @@ We assume the student is already reasonably familiar, in particular, with HTML, 
 
 # Step 0
 
+1. Set-up your development environment 
+   - install node.js (instructions here)[https://github.com/joyent/node/wiki/installation];
+   - install bower (instructions here)[http://bower.io/#install-bower];
+   - download and unzip the MEAN Application Starter Kit [found here](http://scotch.io/bar-talk/setting-up-a-mean-stack-single-page-application).
+   - Either install MongoDB on your local machine (download [here](https://www.mongodb.org/downloads))or set up a MongoLab free account (which you can do [here](https://mongolab.com/).)
