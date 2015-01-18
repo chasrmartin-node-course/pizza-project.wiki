@@ -9,9 +9,15 @@ app.get('/api/', function (req, res) {
 ```
 from using `*` because I was getting an error that "`res does not have sendFile method`"
 
-* when connecting to my mongolab instance from the shell, i was getting this error "2015-01-18T14:35:44.960-0500 error: {
+> Need to look at the code after we're done.
+
+* when connecting to my mongolab instance from the shell, i was getting this error 
+```
+"2015-01-18T14:35:44.960-0500 error: {
 	"$err" : "not authorized for query on todos.system.namespaces",
 	"code" : 13
-} at src/mongo/shell/query.js:131" on the "show collections" command
+} 
+```
+at src/mongo/shell/query.js:131" on the "show collections" command
 
-> Need to look at the code after we're done.
+> This went away when Morgan re-connected to the DB.
