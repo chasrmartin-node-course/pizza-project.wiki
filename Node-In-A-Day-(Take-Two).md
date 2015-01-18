@@ -135,6 +135,8 @@ Yeah, that's it.  No DDL.  Our database consists of a bunch of JSON records:
 
 and the `_id` part -- which is the "primary key" is generated automagically by Mongo.
 
+> Note that this is just demonstration so far. Our real model will be tied in with the Angular component.
+
 #### Step 3: Create Routes
 
 Again, following the tutorial:
@@ -197,3 +199,21 @@ Again, following the tutorial:
 
 ```
 
+#### Step 4: Run the app and stop and think
+
+You can now run the primitive ap[plication with `node server.js`.  
+
+What have we done?
+
+* we have the basic structure for the application
+* we've defined out API
+
+But what's a RESTful API?
+
+Representational State Transfer (REST) is the natural architectural style for Web APIs. The basic idea is this:
+
+* we create a hierarchy of *resources* which are the data that we will manage, in this case "to do items".
+* we name those resources using HTTP URL paths
+* we manipulate them using the HTTP verbs: GET for "read", POST for "create", PUT for "update", and DELETE for, you guessed it, "delete".
+
+Our API now has a route to '/api/todos/' and defies two operations: "read all existing todos" and "create a new todo and return the whole list of todos again."
